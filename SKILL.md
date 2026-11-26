@@ -15,3 +15,5 @@ description: 为网页卡片、图片轮播和动效短片制作连贯的逐张�
 4. **核对真的动起来的样子。** 查滑入、放大、交接、归位及最后一拍。定位突兀时看逐帧位移、间距和可见性，尤其是经过中央与开始归位的前后帧。视频有已定时长时直接按成片时间轴渲染，原画与音轨都做核对。网页交互另检查键盘操作和减少动态效果的模式。
 
 实现与验收细节见 [Timing and layout](references/timing-and-layout.md)。需要 JS 可寻址的轨道时复用 [motion-curves.mjs](assets/motion-curves.mjs) 的无依赖函数。只是几张卡片间的简单状态变化时，可直接用 CSS transition 和 FLIP。
+
+做扇形牌堆、卡片飞入设备或系列短片接镜时，先选一张能在缩略图里认出的作品，跟着它走完离堆、越框、落格三个动作。分组加速的试剪参数和片尾处理见 [Taste Studio 实例](references/timing-and-layout.md#从一张主卡到一屏作品)。
